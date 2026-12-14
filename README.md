@@ -1,4 +1,4 @@
-# 🌱 Sizwe Coffee Year-End Review
+# 🌱 Sizwe Coffee Business Review
 ## 📖 Project Overview
 
 Sizwe Coffee (Pty) Ltd is a fictional coffee roastery and wholesale supplier based in Isando, Johannesburg, with a second distribution centre in Epping, Cape Town. It roasts green beans and sells to about 1,400 business customers, including grocery chains, restaurant groups, independent cafés, hotels, and offices. However, it does not own retail stores.
