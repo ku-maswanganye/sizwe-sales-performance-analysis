@@ -264,3 +264,103 @@ DIVIDE(
     0
 )
 ```
+**GL Operating Expenses FY2024**:
+```dax
+GL Operating Expenses FY2024 =
+CALCULATE(
+    [Total GL Operating Expenses],
+    dim_date[Financial_Year] = "FY2024"
+)
+```
+**GL Operating Expenses FY2025**:
+```DAX
+GL Operating Expenses FY2025 =
+CALCULATE(
+    [Total GL Operating Expenses],
+    dim_date[Financial_Year] = "FY2025"
+)
+```
+**GL Operating Expenses Growth %**:
+```dax
+GL Operating Expenses Growth % =
+DIVIDE(
+    [GL Operating Expenses FY2025] - [GL Operating Expenses FY2024],
+    [GL Operating Expenses FY2024],
+    0
+)
+```
+**GL Operating Profit FY2024**:
+```dax
+GL Operating Profit FY2024 =
+CALCULATE(
+    [Total GL Operating Profit],
+    dim_date[Financial_Year] = "FY2024"
+)
+```
+**GL Operating Profit FY2025**
+```dax
+GL Operating Profit FY2024 =
+CALCULATE(
+    [Total GL Operating Profit],
+    dim_date[Financial_Year] = "FY2024"
+)
+```
+**GL Operating Profit Margin % FY2024**:
+```dax
+GL Operating Profit Margin FY2024 =
+DIVIDE(
+    [GL Operating Profit FY2024],
+    [GL Revenue FY2024],
+    0
+)
+```
+**GL Operating Profit Margin % FY2025**:
+```dax
+GL Operating Profit Margin FY2025 =
+DIVIDE(
+    [GL Operating Profit FY2025],
+    [GL Revenue FY2025],
+    0
+)
+```
+**GL Finance Costs FY2024**:
+```dax
+GL Finance Costs FY2024 =
+CALCULATE(
+    [Total GL Finance Costs],
+    dim_date[Financial_Year] = "FY2024"
+)
+```
+**GL Finance Costs FY2025**:
+```dax
+GL Finance Costs FY2025 =
+CALCULATE(
+    [Total GL Finance Costs],
+    dim_date[Financial_Year] = "FY2025"
+)
+```
+**GL Finance Costs Growth %**:
+```dax
+GL Finance Costs Growth % =
+DIVIDE(
+    [GL Finance Costs FY2025] - [GL Finance Costs FY2024],
+    [GL Finance Costs FY2024],
+    0
+)
+```
+**GL Foreign Exchange FY2024**:
+```dax
+GL Foreign Exchange FY2024 =
+CALCULATE(
+    [Total GL Foreign Exchange Gain/Loss],
+    dim_date[Financial_Year] = "FY2024"
+)
+```
+**GL Foreign Exchange FY2025**
+```dax
+GL Foreign Exchange FY2025 =
+CALCULATE(
+    [Total GL Foreign Exchange Gain/Loss],
+    dim_date[Financial_Year] = "FY2025"
+)
+```
