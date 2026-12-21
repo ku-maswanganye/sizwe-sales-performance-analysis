@@ -21,7 +21,6 @@ Tables
 ---
 Columns
 
----
 sizwe_ar_ledger
 |Column	| Type | Example
 | --- | --- | ---
@@ -34,8 +33,6 @@ sizwe_ar_ledger
 |`settlement_date` |	str |	2023-07-02
 |`payment_terms` |	int64	| 30
 
----
-
 sizwe_chart_of_accounts
 |Column |	Type |	Example
 | --- | --- | ---
@@ -45,8 +42,6 @@ sizwe_chart_of_accounts
 |`reporting_line`	|str | Current Assets
 |`is_active` | bool	| True
 
----
-
 sizwe_cost_centres
 |Column	| Type |	Example
 | --- | --- | ---
@@ -54,8 +49,6 @@ sizwe_cost_centres
 |`description` |	str	| Executive and Admin
 |`function` |	str |	Executive
 |`headcount` |	int64 |	31
-
----
 
 sizwe_customers
 |Column	| Type | Example
@@ -69,8 +62,6 @@ sizwe_customers
 |`payment_terms` |	int64	| 60
 |`onboarded_date` |	str | 2016-03-14
 |`rep_id` |	str |	R-001
-
----
 
 sizwe_gl_transactions
 |Column	| Type | Example
@@ -96,8 +87,6 @@ sizwe_products
 |`list_price` |	float64	| 62.91
 |`unit_cost` | float64 |	35.78
 |is_active` |	bool | True
-
----
 
 sizwe_rep_visits
 |Colum | Type	| Example
